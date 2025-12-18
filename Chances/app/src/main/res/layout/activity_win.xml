@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Win"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/texture"
+    >
+
+
+    <TextView
+        android:layout_marginTop="120dp"
+        android:layout_width="150sp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:text="Subject you survived the game."
+        android:gravity="center"
+        android:textSize="20sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        />
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="You made enough right choices to outlive your opponent."
+        android:gravity="center"
+        android:textSize="23sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        />
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="You Survived"
+        android:gravity="center"
+        android:textSize="100sp"
+
+        android:fontFamily="@font/witch"
+        android:textColor="@color/black"
+        />
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="I would like to quote"
+        android:gravity="center"
+        android:textSize="25sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:id="@+id/nameTV"
+        />
+
+    <TextView
+
+        android:layout_width="250sp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:text="It is not the strength of the body that counts, but the strength of the spirit."
+        android:gravity="center"
+        android:textSize="20sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        />
+
+
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/nameTV"
+        android:layout_gravity="center"
+        android:layout_marginTop="10sp"
+        android:id="@+id/mailTV"/>
+
+    <Button
+        android:layout_width="200dp"
+        android:layout_gravity="center"
+        android:layout_height="70dp"
+        android:text="Go Back"
+        android:textColor="@color/white"
+        android:onClick="go_back"
+        android:background="@drawable/button_border"
+        />
+
+
+
+
+</LinearLayout>

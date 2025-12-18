@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Login"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/texture"
+    >
+
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_width="150sp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:text="I'm afraid I've got some bad news... As you have just"
+        android:gravity="center"
+        android:textSize="20sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        />
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="entered the Game of"
+        android:gravity="center"
+        android:textSize="25sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        />
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chances"
+        android:gravity="center"
+        android:textSize="130sp"
+
+        android:fontFamily="@font/witch"
+        android:textColor="@color/black"
+        />
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome Visitor,"
+        android:gravity="center"
+        android:textSize="25sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:id="@+id/nameTV"
+        />
+
+
+    <EditText
+        android:layout_width="250dp"
+        android:layout_height="50dp"
+        android:hint="Enter your Email"
+        android:gravity="center"
+        android:id="@+id/user_mail"
+        android:layout_gravity="center"
+        android:inputType="textEmailAddress"
+        android:textColor="@color/black"
+        />
+    <EditText
+        android:layout_width="250dp"
+        android:layout_height="50dp"
+        android:hint="Enter your password"
+        android:gravity="center"
+        android:inputType="textPassword"
+        android:layout_gravity="center"
+        android:id="@+id/user_pass"
+        android:textColor="@color/black"
+        />
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+   android:layout_gravity="center"
+    >
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+
+        >
+
+        <Button
+            android:textColor="@color/white"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Log In"
+            android:layout_marginTop="15dp"
+            android:textAllCaps="false"
+            android:background="@drawable/button_border"
+
+
+            android:id="@+id/login_btn"/>
+
+        <Button
+            android:layout_marginTop="15dp"
+            android:textColor="@color/white"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Sign Up"
+            android:textAllCaps="false"
+            android:background="@drawable/button_border"
+
+
+            android:id="@+id/signup_btn"/>
+
+
+
+    </LinearLayout>
+
+
+
+
+</LinearLayout>
+
+
+    <TextView
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:text="In this game you and a friend of yours will be given a set of pills, which may or may not just kill the person. Each person will take chances alternatively, utill only one remains."
+        android:gravity="center"
+        android:textSize="20sp"
+
+        android:fontFamily="cursive"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        />
+</LinearLayout>

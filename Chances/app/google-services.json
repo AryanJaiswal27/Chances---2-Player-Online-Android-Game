@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "218073777609",
+    "project_id": "chances27",
+    "storage_bucket": "chances27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218073777609:android:67f6e031fcf4ea30915418",
+        "android_client_info": {
+          "package_name": "com.example.chances"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "218073777609-cmubbpujs4hrp9o5505n3u6hdptrjekr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chances",
+            "certificate_hash": "f69ac9fda4a09ae06575ce7ed3a16b03b1b57c2a"
+          }
+        },
+        {
+          "client_id": "218073777609-lcs8b6129ujo90f72nm9t81osqgmk3qr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPuyQ1b3SLH0KbR6_nNyDlB54nKMrMSVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "218073777609-d9po078utvdqqodsuc6lka46l5mdignn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
